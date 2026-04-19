@@ -1,0 +1,20 @@
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Build / IDE
+bin/
+obj/
+.vs/
+*.user
+*.suo
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Logs and local artifacts (adjust when artifact paths are defined)
+artifacts/
+logs/
+*.log
